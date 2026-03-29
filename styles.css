@@ -1,0 +1,72 @@
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('https://png.pngtree.com/thumb_back/fh260/background/20230408/pngtree-wall-tile-texture-background-image_2163956.jpg');
+    background-repeat: no-repeat;
+    background-size:cover;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+}
+
+.clock-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.date {
+    font-size: 18px;
+    color: rgb(0, 157, 255);;
+    font-weight: bold;
+    margin-left: 10px;
+    text-shadow: 0 0 6px rgb(0, 157, 255);
+}
+
+.outer-box {
+    padding: 30px;
+    background-color: hotpink;
+    border: 2px solid rgb(0, 157, 255);
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgb(0, 157, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(10px);
+}
+
+.container {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.circle {
+    width: 110px;
+    height: 110px;
+    background-color: red;
+    border: 2px solid red;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: chartreuse;
+    font-size: 28px;
+    font-weight: bold;
+    box-shadow: 0 0 15px rgb(0, 157, 255);
+    backdrop-filter: blur(8px);
+    transition: transform 0.3s;
+}
+
+.circle:hover {
+    transform: scale(1.05);
+}
+
+.colon {
+    font-size: 40px;
+    color: rgb(0, 157, 255);
+}
